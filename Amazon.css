@@ -1,0 +1,237 @@
+*{
+    margin: 0;
+    font-family: arial;
+    border: border-box;
+
+}
+.navbar{
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav-logo{
+    height: 50px;
+    width:100px ;
+}
+.logo{
+    background-image: url("amaz.webp");
+    background-size: cover;
+     height: 50px;
+     width: 100%;
+}
+.border{
+    border:1.5px solid transparent ;
+}
+.border:hover{
+     border:1.5px solid white ;
+}
+/** box2**/
+.add1
+{
+    color: #cccccc;
+    font-size: 0.75rem;
+    margin-left: 20px;
+}
+.add2{
+     font-size: 1rem;
+     margin-left: 1px;
+}
+.addicon{
+    display: flex;
+    align-items: center;
+}
+/**box3**/
+.navsearch{
+    display: flex;
+    justify-content:space-evenly ;
+    background-color: #2c9f9f;
+    width: 620px;
+    height: 40px;
+    border-radius:4px ;
+}
+.searchselect{
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border: none;
+}
+.searchinput{
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+.searchicon{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    background-color: #febd68;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    color: #0f1111;
+}
+.navsearch:hover{
+         border: 2px solid orange;
+}
+/**box4**/
+span{
+    font-size: 0.7rem;
+}
+.signtxt{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+/** box6**/
+.cart i{
+    font-size: 30px;
+}
+.cart{
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+/**panel**/
+.panel{
+    height: 40px;
+    background-color: #222f3d;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+.panelopt p{
+    display: inline;
+    margin: 15px;
+}
+.panelopt{
+    width: 70%;
+    font-size: 0.85rem;
+}
+.deals{
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+/**HeroSEction**/
+.herosec{
+    height: 400px;
+    background-image: url("amazon_logo.jpg");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+.heromsg{
+    background-color: white;
+    color: #0f1111;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80%;
+    margin-bottom: 25px;
+}
+.heromsg a{
+    color: #007185;
+}
+/**Boxes shop**/
+.box{
+    height: 400px;
+    /* border: 2px solid black; */
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 20px;
+    margin-top: 15px;
+}
+.shopsec{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color:rgb(76, 92, 48) ;
+}
+.boximg{
+    height:320px;
+    background-size: contain;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.boxcontent{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.boxcontent p{
+    color: #007185;
+}
+footer{
+    margin-top: 10px;
+}
+.foot1{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.foot2{
+    background-color: #222f3d;
+    color: white;
+    height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul{
+    margin-top: 20px;
+}
+ul a{
+    display: block;
+    font-size: 0.80rem;
+    margin-top:10px;
+    color: #dddddd;
+}
+.foot3{
+    background-color: #222f3d;
+    color: white;
+    border-top: 0.5px solid white;
+    height: 68px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.logo{
+    background-image: url("amaz.webp");
+    background-size: cover;
+     height: 50px;
+     width: 100px;
+     
+    
+}
+.foot4{
+    background-color: #0f1111;
+    color:white ;
+    height: 80px;
+    text-align: center;
+    padding-top: 10px;
+    /* display: flex;
+   
+    align-items: center;
+    justify-content: center; */
+}
+.pages{
+     padding-top: 25px;
+
+}
+.coryrig{
+     padding-top: 5px;
+     font-size: 0.9rem;
+   
+}
+.pages a{
+    margin-right: 10px;
+    font-size: 0.8rem;
+}

@@ -1,0 +1,43 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(52, 162, 193);
+    background-image: url("Pic2.jpg");
+    background-size: cover;
+    color: white;
+    position: fixed;
+    right: 0;
+    top: 50px;
+    
+
+   /* border: 2px solid black;
+   display: inline-block; */
+}
+/*  */
+/* #box2{
+    background-image: url("Pic2.jpg");
+    background-size: contain;
+    /* position: relative;
+    top: 30px;
+    left: 40px;
+    z-index: 4; */
+/*
+/* #box3{
+     background-image: url("Pic3.jpg");
+     background-size: cover;
+    /* position: absolute;
+    top: 500px;
+    left: 20px;
+    z-index: 3; */
+
+/* #box5{
+    position: sticky;
+    top: 0px;
+    z-index: 2;
+}
+#box4{
+    position: fixed;
+     top: 0;
+     left: 20px;
+    
+} */

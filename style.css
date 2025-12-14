@@ -1,0 +1,29 @@
+/* Element selector */
+h1{
+    color: blue;
+    background-color: #504b3a;
+}
+p{
+    color:#646F58;
+}
+button{
+    color:#7d8570;
+    background-color: black;
+}
+body{
+    background-color: rgba(108, 88, 52, 0.404);
+}
+ /* universal selector */
+*{
+    color: skyblue;
+} 
+ /* Id selector */
+ #Heading1{
+    color: #5a674c;
+ }
+ #heading2{
+    color: #5b543e;
+ }
+ .Myclass{
+    color: #8e9370;
+ }
